@@ -9,6 +9,12 @@ export default function Writing() {
 
   const allArticles = [
     {
+      title: "stage fright part 2",
+      href: "https://evanlin.substack.com/p/stage-fright-part-2",
+      date: "November 24th, 2026",
+      excerpt: "i guess it was just my luck that a spot miraculously opened up, and i was able to sign up for that C",
+    },
+    {
       title: "stage fright",
       href: "https://evanlin.substack.com/p/stage-fright",
       date: "November 14th, 2026",
