@@ -16,6 +16,8 @@ const nextConfig = {
     return [
       { source: "/🎧", destination: "/music" },
       { source: "/%F0%9F%8E%A7", destination: "/music" },
+      { source: "/🎤", destination: "/performances" },
+      { source: "/%F0%9F%8E%A4", destination: "/performances" },
     ];
   },
   async redirects() {
