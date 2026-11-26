@@ -57,6 +57,15 @@ export default function Navigation() {
           >
             contact
           </a>
+
+          <Link
+            href="/🎧"
+            aria-label="Listen to music"
+            title="Listen to music"
+            className="text-base text-red-900 hover:underline"
+          >
+            🎧
+          </Link>
         </div>
       </div>
     </nav>

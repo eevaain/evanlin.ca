@@ -12,6 +12,12 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [],
   },
+  async rewrites() {
+    return [
+      { source: "/🎧", destination: "/music" },
+      { source: "/%F0%9F%8E%A7", destination: "/music" },
+    ];
+  },
   async redirects() {
     return ["writing", "reading"].flatMap((section) =>
       ["exploring%20attnres", "exploring attnres"].map((slug) => ({
