@@ -1,0 +1,41 @@
+.mount:global(.music-tv-container) {
+  --radio-foot-offset: 8px;
+  --shelf-contact-y: 18px;
+  --shelf-height: 74px;
+  position: relative;
+  isolation: isolate;
+  /* Align the shelf's y=18 surface with the feet's bottom at radio + 8px. */
+  padding-bottom: calc(var(--shelf-height) + var(--radio-foot-offset) - var(--shelf-contact-y));
+}
+
+.mount :global(.music-tv) {
+  z-index: 1;
+}
+
+.mount :global(.music-tv-feet) {
+  bottom: calc(-1 * var(--radio-foot-offset));
+}
+
+.mount :global(.music-tv-feet span) {
+  box-shadow: 0 1px 2px rgb(39 27 18 / 45%);
+}
+
+.shelf {
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  left: -20px;
+  display: block;
+  width: calc(100% + 40px);
+  max-width: none;
+  height: var(--shelf-height);
+  overflow: visible;
+  filter: drop-shadow(0 7px 5px rgb(62 39 23 / 14%));
+}
+
+@container (max-width: 340px) {
+  .shelf {
+    width: calc(100% + 48px);
+    left: -24px;
+  }
+}

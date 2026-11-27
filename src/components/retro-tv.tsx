@@ -1,16 +1,20 @@
 import { useId, type ReactNode } from "react";
+import RadioShelf from "@/components/radio-shelf";
+import shelfStyles from "./radio-shelf.module.css";
+import "./retro-tv.css";
 
 type RetroTVProps = {
   children: ReactNode;
   channel: number;
   onNext: () => void;
+  shelf?: boolean;
 };
 
-export default function RetroTV({ children, channel, onNext }: RetroTVProps) {
+export default function RetroTV({ children, channel, onNext, shelf = false }: RetroTVProps) {
   const id = useId().replace(/:/g, "");
 
   return (
-    <div className="music-tv-container">
+    <div className={`music-tv-container ${shelf ? shelfStyles.mount : ""}`}>
       <section className="music-tv" aria-label="Retro television music player">
         <svg
           className="music-tv-chassis"
@@ -83,6 +87,7 @@ export default function RetroTV({ children, channel, onNext }: RetroTVProps) {
         </div>
         <div className="music-tv-feet" aria-hidden="true"><span /><span /></div>
       </section>
+      {shelf && <RadioShelf />}
     </div>
   );
 }

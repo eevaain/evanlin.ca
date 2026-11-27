@@ -1,5 +1,5 @@
 import Link from "next/link";
-import BlogPhotos from "@/components/blog-photos";
+import MusicPlayer from "@/components/music-player";
 
 export default function Writing() {
   const parseDate = (dateStr: string) => {
@@ -107,7 +107,9 @@ export default function Writing() {
   return (
     <div className="mx-auto max-w-3xl pt-2 md:pt-10">
       <div className="flex flex-col gap-2 md:pr-10">
-        <BlogPhotos />
+        <div className="w-full max-w-[656px]">
+          <MusicPlayer showLinks={false} shelf />
+        </div>
 
         <h2 className="mt-4 text-xl text-red-900 md:text-2xl">evan{"'"}s blog</h2>
 

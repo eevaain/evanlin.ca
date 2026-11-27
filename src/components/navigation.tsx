@@ -59,15 +59,6 @@ export default function Navigation() {
           </a>
 
           <Link
-            href="/🎧"
-            aria-label="Listen to music"
-            title="Listen to music"
-            className="text-base text-red-900 hover:underline"
-          >
-            🎧
-          </Link>
-
-          <Link
             href="/🎤"
             aria-label="Watch my performances"
             title="Watch my performances"
