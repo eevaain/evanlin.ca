@@ -5,7 +5,7 @@ import RandomAccent from "@/components/random-accent";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.evanlin.ca"),
-  title: "Evan Lin",
+  title: "evanlin.ca",
   description:
     "Evan Lin's personal website - fascinated by fundamental building blocks and opening black boxes.",
   icons: {

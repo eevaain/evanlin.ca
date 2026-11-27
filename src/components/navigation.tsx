@@ -20,6 +20,14 @@ export default function Navigation() {
           </Link>
 
           <Link
+            href="/🎤"
+            title="Watch my performances"
+            className="text-base text-red-900 hover:underline"
+          >
+            music!
+          </Link>
+
+          <Link
             href="/about"
             className="text-base text-red-900 hover:underline"
           >
@@ -57,15 +65,6 @@ export default function Navigation() {
           >
             contact
           </a>
-
-          <Link
-            href="/🎤"
-            aria-label="Watch my performances"
-            title="Watch my performances"
-            className="text-base text-red-900 hover:underline"
-          >
-            🎤
-          </Link>
         </div>
       </div>
     </nav>
